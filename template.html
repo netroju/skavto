@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>СК-авто — шиномонтаж и заправка автокондиционеров на Смольной, Москва</title>
+<meta name="description" content="Сервисный комплекс СК-авто на Смольной улице 34, стр. 8: шиномонтаж, заправка и диагностика автокондиционеров, сезонное хранение шин, ОСАГО. Рейтинг 4,8 на Яндекс Картах. Ежедневно, м. Беломорская.">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f172a'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%2340c9a0' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23e8fff7'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#0f172a; --ink-2:#334155; --muted:#64748b;
+    --line:#e6ebf1; --bg:#ffffff; --bg-soft:#f6f8fa; --bg-tint:#effaf5;
+    --accent:#12a87c; --accent-d:#0a7d5c; --accent-l:#e6f8f1;
+    --radius:18px; --radius-sm:12px;
+    --shadow:0 1px 2px rgba(15,23,42,.04), 0 12px 32px -12px rgba(15,23,42,.14);
+    --shadow-lg:0 2px 4px rgba(15,23,42,.04), 0 28px 60px -24px rgba(15,23,42,.28);
+    --max:1180px;
+    --font:"Inter","SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;line-height:1.6;font-size:16.5px}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer;border:0;background:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-d);background:var(--accent-l);padding:7px 14px;border-radius:100px}
+  h1,h2,h3,h4{margin:0;line-height:1.15;letter-spacing:-.02em;font-weight:700}
+  h2{font-size:clamp(28px,3.4vw,42px)}
+  h3{font-size:20px;letter-spacing:-.01em}
+  p{margin:0}
+  .lead{color:var(--ink-2);font-size:clamp(16px,1.4vw,18.5px);max-width:60ch}
+  .section{padding:clamp(64px,7vw,104px) 0}
+  .section--soft{background:var(--bg-soft)}
+  .sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:clamp(28px,3.5vw,48px)}
+  .sec-head .lead{margin-top:14px}
+
+  /* ---------- header ---------- */
+  .hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(14px) saturate(160%);border-bottom:1px solid var(--line)}
+  .hdr-in{display:flex;align-items:center;gap:28px;height:74px}
+  .logo{display:flex;align-items:center;gap:11px;font-weight:750;letter-spacing:-.02em;font-size:19px}
+  .logo-mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(150deg,#0f172a,#1e3a37);display:grid;place-items:center;flex:none}
+  .logo small{display:block;font-size:11px;font-weight:550;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);line-height:1}
+  .nav{display:flex;gap:26px;margin-left:auto;font-size:15px;color:var(--ink-2);font-weight:520}
+  .nav a{position:relative;padding:4px 0}
+  .nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--accent);transition:right .25s ease;border-radius:2px}
+  .nav a:hover::after{right:0}
+  .hdr-cta{display:flex;align-items:center;gap:14px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:100px;font-weight:640;font-size:15.5px;transition:transform .18s ease, box-shadow .22s ease, background .2s ease;white-space:nowrap;align-items:center;justify-content:center}
+  .btn:active{transform:translateY(1px)}
+  .btn--primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px -10px rgba(18,168,124,.9)}
+  .btn--primary:hover{background:var(--accent-d);box-shadow:0 14px 30px -12px rgba(10,125,92,.85)}
+  .btn--ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .btn--ghost:hover{border-color:#cbd5e1;background:#fbfdff}
+  .btn--dark{background:var(--ink);color:#fff}
+  .btn--dark:hover{background:#1b2740}
+  .phone-top{font-weight:700;font-size:16px;white-space:nowrap}
+  .burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);place-items:center}
+  .burger span{display:block;width:19px;height:2px;background:var(--ink);border-radius:2px;position:relative}
+  .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:19px;height:2px;background:var(--ink);border-radius:2px}
+  .burger span::before{top:-6px}.burger span::after{top:6px}
+  .mobile-nav{display:none;border-bottom:1px solid var(--line);background:#fff}
+  .mobile-nav.open{display:block}
+  .mobile-nav a{display:block;padding:13px 24px;border-top:1px solid var(--line);font-weight:550;color:var(--ink-2)}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#f8fbfa 0%,#ffffff 62%)}
+  .hero::before{content:"";position:absolute;inset:-20% 40% 30% -15%;background:radial-gradient(closest-side,rgba(18,168,124,.14),transparent 70%);pointer-events:none}
+  .hero-in{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,4vw,64px);align-items:center;padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(48px,6vw,88px)}
+  .hero h1{margin:22px 0 0}
+  .hero h1 em{font-style:normal;color:var(--accent-d)}
+  .hero .lead{margin-top:20px;font-size:clamp(16px,1.5vw,19px)}
+  .hero-list{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px;font-size:15.5px;color:var(--ink-2)}
+  .hero-list li{display:flex;gap:10px;align-items:flex-start}
+  .tick{width:22px;height:22px;border-radius:50%;background:var(--accent-l);color:var(--accent-d);display:grid;place-items:center;flex:none;margin-top:1px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:26px;font-size:14.5px;color:var(--muted)}
+  .hero-meta .sep{width:4px;height:4px;border-radius:50%;background:#cbd5e1;flex:none}
+  .hero-meta b{color:var(--ink);font-weight:650}
+  .hero-media{position:relative}
+  .hero-img{border-radius:26px;overflow:hidden;box-shadow:var(--shadow-lg);aspect-ratio:4/3.35;background:#e8eef1}
+  .hero-img img{width:100%;height:100%;object-fit:cover}
+  .float-card{position:absolute;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.8);border-radius:16px;box-shadow:var(--shadow);padding:14px 18px;display:flex;gap:12px;align-items:center}
+  .float-card--rating{left:-16px;top:26px}
+  .float-card--open{left:auto;right:-10px;bottom:-18px}
+  .rating-num{font-size:26px;font-weight:750;line-height:1;letter-spacing:-.02em}
+  .stars{color:#f5a623;font-size:12.5px;letter-spacing:1px;line-height:1.2}
+  .float-card small{color:var(--muted);font-size:12.5px;display:block}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(18,168,124,.16);flex:none}
+  .dot.off{background:#94a3b8;box-shadow:0 0 0 4px rgba(148,163,184,.16)}
+
+  /* ---------- strip ---------- */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+  .strip-in{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .strip-item{padding:26px 28px;border-left:1px solid var(--line);display:flex;gap:14px;align-items:center}
+  .strip-item:first-child{border-left:0;padding-left:0}
+  .strip-item strong{display:block;font-size:22px;letter-spacing:-.02em;line-height:1.1}
+  .strip-item span{font-size:13.5px;color:var(--muted)}
+
+  /* ---------- services ---------- */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 1px 2px rgba(15,23,42,.03);transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;display:flex;flex-direction:column}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#dbe3ea}
+  .card-ico{width:52px;height:52px;border-radius:14px;background:var(--accent-l);display:grid;place-items:center;color:var(--accent-d);margin-bottom:20px}
+  .card p{color:var(--ink-2);font-size:15.5px;margin-top:10px}
+  .card ul{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+  .card ul li{font-size:13.5px;color:var(--ink-2);background:var(--bg-soft);border:1px solid var(--line);border-radius:100px;padding:5px 11px}
+  .card .price{margin-top:auto;padding-top:18px;font-size:14.5px;color:var(--muted)}
+  .card .price b{color:var(--ink);font-size:16px}
+
+  /* ---------- why ---------- */
+  .why{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,4vw,60px);align-items:center}
+  .why-media{display:grid;grid-template-columns:1.08fr 1fr;gap:14px}
+  .why-media img{border-radius:var(--radius);width:100%;height:100%;object-fit:cover;box-shadow:var(--shadow)}
+  .why-media .tall{grid-row:span 2}
+  .why-media .wide{aspect-ratio:4/3.1}
+  .why-media .full{grid-column:1/-1;aspect-ratio:16/6}
+  .feat{display:grid;gap:22px;margin-top:30px}
+  .feat-item{display:flex;gap:16px}
+  .feat-ico{width:44px;height:44px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;flex:none;color:var(--accent-d);box-shadow:0 6px 16px -10px rgba(15,23,42,.5)}
+  .feat-item h4{font-size:16.5px;margin-bottom:4px}
+  .feat-item p{font-size:15px;color:var(--muted)}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;position:relative}
+  .step-num{width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14.5px;margin-bottom:16px}
+  .step h4{font-size:16.5px;margin-bottom:6px}
+  .step p{font-size:14.5px;color:var(--muted)}
+
+  /* ---------- photo gallery ---------- */
+  .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .gal-item{margin:0;border-radius:var(--radius-sm);overflow:hidden;aspect-ratio:1;background:#e8eef1}
+  .gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .gal-item:hover img{transform:scale(1.05)}
+
+  /* ---------- reviews ---------- */
+  .rev-score{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;box-shadow:0 1px 2px rgba(15,23,42,.03)}
+  .rev-score .big{font-size:36px;font-weight:750;letter-spacing:-.03em;line-height:1}
+  .revs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .rev{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:14px}
+  .rev-head{display:flex;align-items:center;gap:12px}
+  .ava{width:42px;height:42px;border-radius:50%;background:linear-gradient(140deg,#12a87c,#0f172a);color:#fff;display:grid;place-items:center;font-weight:700;flex:none;font-size:16px}
+  .rev-head b{display:block;font-size:15px}
+  .rev-head span{font-size:12.5px;color:var(--muted)}
+  .rev p{font-size:15px;color:var(--ink-2)}
+  .rev .stars{font-size:13px}
+
+  /* ---------- contacts ---------- */
+  .contacts{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,3.5vw,48px);align-items:start}
+  .info-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,3vw,36px);box-shadow:var(--shadow)}
+  .info-row{display:flex;gap:16px;padding:18px 0;border-bottom:1px dashed var(--line)}
+  .info-row:last-child{border-bottom:0;padding-bottom:0}
+  .info-row:first-child{padding-top:0}
+  .info-ico{width:42px;height:42px;border-radius:12px;background:var(--bg-tint);color:var(--accent-d);display:grid;place-items:center;flex:none}
+  .info-row .lbl{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:3px}
+  .info-row .val{font-size:16.5px;font-weight:600;line-height:1.45}
+  .info-row .val a:hover{color:var(--accent-d)}
+  .info-row .sub{font-size:14px;color:var(--muted);font-weight:450;margin-top:3px}
+  .hours{list-style:none;padding:0;margin:6px 0 0;font-size:14.5px;color:var(--ink-2);display:grid;gap:4px;max-width:280px}
+  .hours li{display:flex;justify-content:space-between;gap:16px;padding:3px 6px;border-radius:8px}
+  .hours li.today{background:var(--accent-l);color:var(--accent-d);font-weight:650}
+  .map-card{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+  .map-card img{width:100%;aspect-ratio:16/10.5;object-fit:cover}
+  .map-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;border-top:1px solid var(--line)}
+  .map-foot p{font-size:14px;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .chip{font-size:13.5px;color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:100px;padding:7px 13px;display:inline-flex;gap:7px;align-items:center}
+
+  /* ---------- cta ---------- */
+  .cta-band{background:linear-gradient(135deg,#0f172a 0%,#123c34 100%);color:#fff;border-radius:26px;padding:clamp(32px,4.5vw,58px);display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between;position:relative;overflow:hidden}
+  .cta-band::after{content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;border:44px solid rgba(18,168,124,.22)}
+  .cta-band h2{font-size:clamp(26px,3vw,38px);max-width:22ch}
+  .cta-band p{color:#c7d6d1;margin-top:12px;max-width:44ch;font-size:15.5px}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1}
+  .cta-band .btn--primary{background:#40c9a0;color:#062e24}
+  .cta-band .btn--primary:hover{background:#57dcb5}
+  .cta-band .btn--ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.22);color:#fff}
+  .cta-band .btn--ghost:hover{background:rgba(255,255,255,.16)}
+
+  /* ---------- footer ---------- */
+  .ftr{background:var(--bg-soft);border-top:1px solid var(--line);padding:44px 0 32px;font-size:14.5px;color:var(--muted)}
+  .ftr-in{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between}
+  .ftr .logo{font-size:17px;color:var(--ink)}
+  .ftr a:hover{color:var(--accent-d)}
+  .ftr-cols{display:flex;flex-wrap:wrap;gap:44px}
+  .ftr h5{margin:0 0 10px;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink);font-weight:650}
+  .ftr ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+  .ftr-bot{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:13px}
+
+  /* ---------- mobile sticky bar ---------- */
+  .mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line);gap:10px}
+  .mbar .btn{flex:1;padding:14px 12px;font-size:15px}
+
+  /* reveal on scroll (only armed when JS + IntersectionObserver available) */
+  .reveal{transition:opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal-armed .reveal{opacity:0;transform:translateY(18px)}
+  .reveal-armed .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:1040px){
+    .nav{display:none}
+    .hero-in{grid-template-columns:1fr;gap:36px}
+    .hero-media{order:-1}
+    .hero-img{aspect-ratio:16/11}
+    .float-card--rating{bottom:-20px}
+    .float-card--rating{left:10px;top:auto;bottom:-16px}
+    .float-card--open{display:none}
+    .why{grid-template-columns:1fr}
+    .why-media{grid-template-columns:1fr 1fr}
+    .why-media .tall{grid-row:auto;aspect-ratio:1}
+    .why-media .wide{aspect-ratio:1}
+    .why-media .full{display:none}
+    .steps{grid-template-columns:1fr 1fr}
+    .revs{grid-template-columns:1fr 1fr}
+    .contacts{grid-template-columns:1fr}
+    .strip-in{grid-template-columns:1fr 1fr}
+    .strip-item{padding:20px 0;border-left:0}
+    .strip-item:nth-child(n+3){border-top:1px solid var(--line)}
+  }
+  @media (max-width:760px){
+    body{font-size:16px}
+    .hdr-in{height:64px;gap:12px}
+    .logo small{display:none}
+    .phone-top{display:none}
+    .burger{display:grid;margin-left:auto}
+    .hdr-cta .btn{display:none}
+    .hero-list{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr}
+    .revs{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .gal{grid-template-columns:1fr 1fr}
+    .mbar{display:flex}
+    body{padding-bottom:76px}
+    .section{padding:52px 0}
+    .cta-band{border-radius:20px}
+    .footer-pad{padding-bottom:20px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a href="#top" class="logo" aria-label="СК-авто — на главную">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#40c9a0" stroke-width="2.2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="2.4" fill="#e8fff7" stroke="none"/>
+          <path d="M12 3.6v3M12 17.4v3M3.6 12h3M17.4 12h3"/>
+        </svg>
+      </span>
+      <span>СК-авто<small>Смольная 34, стр. 8</small></span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#why">О сервисе</a>
+      <a href="#gallery">Фото</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="phone-top" href="tel:+79037965335">+7 903 796-53-35</a>
+      <a class="btn btn--primary" href="tel:+79037965335">Позвонить</a>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация">
+    <a href="#services">Услуги</a>
+    <a href="#why">О сервисе</a>
+    <a href="#gallery">Фото</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#contacts">Контакты и график</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+          4,8 на Яндекс Картах · 136 отзывов
+        </span>
+        <h1 style="font-size:clamp(32px,4.4vw,52px);letter-spacing:-.035em;line-height:1.08">Сервисный комплекс <em>на Смольной</em></h1>
+        <p class="lead">Шиномонтаж, заправка и диагностика автокондиционеров, сезонное хранение шин и ОСАГО — всё для вашего автомобиля в одном месте, рядом с метро Беломорская.</p>
+        <ul class="hero-list">
+          <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>Без очередей в пик сезона</li>
+          <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>Итальянское оборудование M&amp;B, TEXA</li>
+          <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>Проверка и подкачка колёс — бесплатно</li>
+          <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>5 минут от м. Беломорская</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="tel:+79037965335">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Записаться по телефону
+          </a>
+          <a class="btn btn--ghost" href="#contacts">Как доехать</a>
+        </div>
+        <div class="hero-meta">
+          <span><b>Москва</b>, Смольная ул., 34, стр. 8</span>
+          <span class="sep" aria-hidden="true"></span>
+          <span id="openState" style="white-space:nowrap"><span class="dot"></span> <b>10:00–19:00</b> · ежедневно</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="hero-img">
+          <img src="{{HERO}}" alt="Сервисный комплекс СК-авто на Смольной улице: въезд в шиномонтаж и пост заправки кондиционеров" fetchpriority="high">
+        </div>
+        <div class="float-card float-card--rating">
+          <div>
+            <div class="rating-num">4,8</div>
+            <div class="stars" aria-label="Оценка 4,8 из 5">★★★★★</div>
+          </div>
+          <div>
+            <small>Яндекс Карты</small>
+            <small style="color:var(--ink);font-weight:600">136 отзывов</small>
+          </div>
+        </div>
+        <div class="float-card float-card--open">
+          <span class="dot"></span>
+          <div><small style="color:var(--ink);font-weight:600" id="openState2">Работаем ежедневно</small><small>10:00–19:00, сб–вс 11:00–18:00</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <div class="wrap strip-in">
+      <div class="strip-item"><div><strong>4,8</strong><span>рейтинг на Яндекс Картах</span></div></div>
+      <div class="strip-item"><div><strong>15+</strong><span>лет на Смольной улице</span></div></div>
+      <div class="strip-item"><div><strong>~40 мин</strong><span>полный шиномонтаж комплекта</span></div></div>
+      <div class="strip-item"><div><strong>Беломорская</strong><span>5 минут пешком от метро</span></div></div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Услуги</span>
+          <h2 style="margin-top:16px">Что мы делаем</h2>
+          <p class="lead">Профессиональное оборудование, опытные мастера и честные сроки. Все работы — по предварительному звонку или без записи, по наличию мест.</p>
+        </div>
+        <a class="btn btn--ghost" href="tel:+79037965335">Уточнить стоимость</a>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/><path d="M12 3v5.6M12 15.4V21M3 12h5.6M15.4 12H21"/></svg>
+          </div>
+          <h3>Шиномонтаж</h3>
+          <p>Сезонная смена резины, монтаж и демонтаж, электронная балансировка. Все работы — с обязательной мойкой колёс.</p>
+          <ul>
+            <li>R13–R22</li><li>Run Flat</li><li>Низкий профиль</li><li>Балансировка</li>
+          </ul>
+          <div class="price">Комплект колёс <b>от 1 200 ₽</b> · балансировка R15–R17 <b>от 250 ₽</b></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M17 6.5c0-2-2.2-3-5-3s-5 1-5 3 2.2 2.8 5 3 5 1 5 3-2.2 3-5 3-5-1-5-3"/></svg>
+          </div>
+          <h3>Заправка и диагностика автокондиционера</h3>
+          <p>Диагностика давления, поиск утечек, вакуумирование и заправка фреоном R134a / R1234yf на итальянском оборудовании TEXA.</p>
+          <ul>
+            <li>R134a</li><li>R1234yf</li><li>Поиск утечек</li><li>Чистка системы</li>
+          </ul>
+          <div class="price">Диагностика <b>от 1 000 ₽</b> · заправка <b>от 3 500 ₽</b></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 8.5L12 3l9 5.5V17l-9 5.5L3 17V8.5z"/><path d="M3 8.5L12 14l9-5.5M12 14v8.5"/></svg>
+          </div>
+          <h3>Сезонное хранение шин</h3>
+          <p>Отапливаемый склад в комплексе: колёса промаркированы, хранятся в сборе или без дисков. Забрать можно в любой день сезона.</p>
+          <ul>
+            <li>Хранение в сборе</li><li>Маркировка</li><li>Приёмка в день обращения</li>
+          </ul>
+          <div class="price">Хранение комплекта <b>сезон</b> — уточняйте по телефону</div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l7.5 3.4v5.3c0 4.6-3.1 8.3-7.5 9.8-4.4-1.5-7.5-5.2-7.5-9.8V6.4L12 3z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>
+          </div>
+          <h3>Ремонт шин и вулканизация</h3>
+          <p>Устраняем проколы, боковые порезы и грыжи, устанавливаем вентили и датчики давления. Ошиповка и омоложение протектора.</p>
+          <ul>
+            <li>Прокол</li><li>Боковой порез</li><li>Грыжа</li><li>Ошиповка</li>
+          </ul>
+          <div class="price">Ремонт прокола <b>от 400 ₽</b></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 13l1.8-5.2A2 2 0 0 1 8.7 6.4h6.6a2 2 0 0 1 1.9 1.4L19 13"/><rect x="3" y="13" width="18" height="5.5" rx="1.8"/><circle cx="7.5" cy="18.5" r="1.6"/><circle cx="16.5" cy="18.5" r="1.6"/></svg>
+          </div>
+          <h3>Автострахование ОСАГО</h3>
+          <p>Оформляем электронный полис ОСАГО для легковых автомобилей. Помогаем с расчётом и вопросами по страховке прямо на месте.</p>
+          <ul>
+            <li>Е-ОСАГО</li><li>Все регионы</li><li>Оформление за 15 минут</li>
+          </ul>
+          <div class="price">Оформление <b>без комиссии</b></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M14.7 6.3a4.5 4.5 0 1 0 5.6 5.6L9.9 22.3a2.5 2.5 0 0 1-3.6-3.5L16.7 8.4"/><circle cx="17.5" cy="4.5" r="2.2"/></svg>
+          </div>
+          <h3>Комплексное обслуживание</h3>
+          <p>Подкачка шин, чернение резины, утилизация старых покрышек, замена масла компрессора кондиционера и мелкие слесарные работы.</p>
+          <ul>
+            <li>Подкачка</li><li>Чернение</li><li>Утилизация</li>
+          </ul>
+          <div class="price">Мелкие работы <b>от 200 ₽</b></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="section section--soft" id="why">
+    <div class="wrap why">
+      <div class="reveal">
+        <span class="eyebrow">Почему нас выбирают</span>
+        <h2 style="margin-top:16px">Сервис, к которому<br>возвращаются годами</h2>
+        <p class="lead" style="margin-top:16px">СК-авто работает на Смольной улице не первый год: клиенты приезжают сюда за быстрой помощью и остаются на сезонное хранение. Рейтинг 4,8 — результат живого, человеческого отношения к каждому автомобилю.</p>
+        <div class="feat">
+          <div class="feat-item">
+            <span class="feat-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+            <div><h4>Быстро даже в сезон</h4><p>На пике «переобувки» работают несколько постов — по телефону честно подскажем, когда лучше приехать.</p></div>
+          </div>
+          <div class="feat-item">
+            <span class="feat-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg></span>
+            <div><h4>Профессиональное оборудование</h4><p>Балансировочные и монтажные стенды M&amp;B, диагностика и заправка кондиционеров TEXA.</p></div>
+          </div>
+          <div class="feat-item">
+            <span class="feat-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+            <div><h4>Мастера с опытом</h4><p>Все работы выполняют специалисты с многолетним стажем — без «стажёров на подхвате».</p></div>
+          </div>
+          <div class="feat-item">
+            <span class="feat-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
+            <div><h4>Удобное расположение</h4><p>5 минут от метро Беломорская, свой заезд с Проектируемого проезда № 6189 и бесплатная парковка у поста.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="why-media reveal">
+        <img class="tall" src="{{H1}}" alt="Пост заправки автокондиционеров СК-авто">
+        <img class="wide" src="{{H2}}" alt="Шиномонтажный пост с профессиональным оборудованием">
+        <img class="full" src="{{H3}}" alt="Оборудование для балансировки колёс M&amp;B">
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Как записаться</span>
+          <h2 style="margin-top:16px">Четыре шага — и вы на месте</h2>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><div class="step-num">1</div><h4>Позвоните или приезжайте</h4><p>Позвоните по телефону <a href="tel:+79037965335" style="color:var(--accent-d);font-weight:600">+7 903 796-53-35</a> — скажем, есть ли очередь и когда лучше приехать.</p></div>
+        <div class="step reveal"><div class="step-num">2</div><h4>Заезжайте в комплекс</h4><p>Москва, Смольная ул., 34, стр. 8. Ориентир — вывеска «ШИНОМОНТАЖ» и пост «Заправка кондиционеров».</p></div>
+        <div class="step reveal"><div class="step-num">3</div><h4>Согласуем работы</h4><p>Мастер осматривает колёса или систему кондиционера и называет точную стоимость до начала работ.</p></div>
+        <div class="step reveal"><div class="step-num">4</div><h4>Забирайте авто</h4><p>Шиномонтаж комплекта — обычно около 40 минут. Оплата картой или наличными.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section section--soft" id="gallery">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Фотографии</span>
+          <h2 style="margin-top:16px">Так выглядит наш комплекс</h2>
+          <p class="lead">Реальные фото с постов и из зоны обслуживания на Смольной, 34, стр. 8.</p>
+        </div>
+      </div>
+      <div class="gal reveal">
+{{GALLERY}}
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Отзывы</span>
+          <h2 style="margin-top:16px">Что говорят клиенты</h2>
+        </div>
+        <div class="rev-score">
+          <div class="big">4,8</div>
+          <div>
+            <div class="stars" aria-label="Оценка 4,8 из 5">★★★★★</div>
+            <small style="color:var(--muted);font-size:13.5px">136 отзывов на Яндекс Картах</small>
+          </div>
+        </div>
+      </div>
+      <div class="revs">
+        <article class="rev reveal">
+          <div class="stars">★★★★★</div>
+          <p>«Сделали без очереди качественно и очень быстро, в самый пик смены резины. Попутно вытащили саморез и заклеили прокол. Спасибо!»</p>
+          <div class="rev-head"><span class="ava">С</span><div><b>Сергей</b><span>11 ноября</span></div></div>
+        </article>
+        <article class="rev reveal">
+          <div class="stars">★★★★★</div>
+          <p>«Уже 4 года доверяю, храню и меняю здесь колёса. Всё чётко, быстро — ребята всегда честно подскажут, стоит ли приехать именно сейчас. Замечательный, открытый к диалогу собственник бизнеса.»</p>
+          <div class="rev-head"><span class="ava">А</span><div><b>Angelina</b><span>9 ноября</span></div></div>
+        </article>
+        <article class="rev reveal">
+          <div class="stars">★★★★★</div>
+          <p>«По пути самое удобное место для экстренной помощи в шиномонтаже. Удобное расположение, быстро решили проблему спускающего колеса за приятные деньги.»</p>
+          <div class="rev-head"><span class="ava">Н</span><div><b>Наталья Фазлиева</b><span>10 ноября</span></div></div>
+        </article>
+        <article class="rev reveal">
+          <div class="stars">★★★★★</div>
+          <p>«Все отлично сделали, не первый год делаю шиномонтаж. Не верьте отрицательным отзывам.»</p>
+          <div class="rev-head"><span class="ava">Т</span><div><b>Тимур З.</b><span>8 ноября</span></div></div>
+        </article>
+        <article class="rev reveal">
+          <div class="stars">★★★★★</div>
+          <p>«Оперативно ребята всё делают, чинил колесо у них, быстрая диагностика, недорого — рекомендую.»</p>
+          <div class="rev-head"><span class="ava">А</span><div><b>Костриченко Андрей</b><span>6 ноября</span></div></div>
+        </article>
+        <article class="rev reveal">
+          <div class="stars">★★★★★</div>
+          <p>«Уже несколько лет пользуюсь услугами этого шиномонтажа, очень доволен. Быстро и недорого меняют резину. Заправка кондиционера на Hyundai Solaris — всё проверили, заправили, работает отлично!»</p>
+          <div class="rev-head"><span class="ava">Л</span><div><b>Лион И.</b><span>24 мая</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTS -->
+  <section class="section section--soft" id="contacts">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Контакты</span>
+          <h2 style="margin-top:16px">Приезжайте на Смольную, 34</h2>
+          <p class="lead">Заезд с Проектируемого проезда № 6189, между домами 34 и 34А. Метро Беломорская — 5 минут пешком.</p>
+        </div>
+      </div>
+      <div class="contacts">
+        <div class="info-card reveal">
+          <div class="info-row">
+            <span class="info-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
+            <div>
+              <div class="lbl">Адрес</div>
+              <div class="val">Москва, Смольная улица, 34, стр. 8</div>
+              <div class="sub">САО, район Ховрино · м. Беломорская (≈250 м)</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <div>
+              <div class="lbl">Телефон</div>
+              <div class="val"><a href="tel:+79037965335">+7 903 796-53-35</a></div>
+              <div class="sub">Звонки, запись и вопросы по работам</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+            <div style="width:100%">
+              <div class="lbl">График работы</div>
+              <ul class="hours" id="hoursList">
+                <li data-d="1"><span>Понедельник</span><span>10:00 – 19:00</span></li>
+                <li data-d="2"><span>Вторник</span><span>10:00 – 19:00</span></li>
+                <li data-d="3"><span>Среда</span><span>10:00 – 19:00</span></li>
+                <li data-d="4"><span>Четверг</span><span>10:00 – 19:00</span></li>
+                <li data-d="5"><span>Пятница</span><span>10:00 – 19:00</span></li>
+                <li data-d="6"><span>Суббота</span><span>11:00 – 18:00</span></li>
+                <li data-d="0"><span>Воскресенье</span><span>11:00 – 18:00</span></li>
+              </ul>
+              <div class="chips">
+                <span class="chip">Оплата картой и наличными</span>
+                <span class="chip">Парковка у поста</span>
+                <span class="chip">Без записи</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-card reveal">
+          <img src="{{MAP}}" alt="Карта: СК-авто на Смольной улице, 34, стр. 8, Москва">
+          <div class="map-foot">
+            <p>Смольная ул., 34, стр. 8 · м. Беломорская</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <a class="btn btn--primary" href="https://yandex.ru/maps?mode=routes&rtext=~55.864106,37.478749&ruri=~ymapsbm1:%2F%2Forg%3Foid%3D1019497988" target="_blank" rel="noopener">Построить маршрут</a>
+              <a class="btn btn--ghost" href="https://yandex.ru/maps/org/1019497988" target="_blank" rel="noopener">Открыть в Яндекс Картах</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:clamp(32px,4vw,56px)" class="reveal">
+        <div class="cta-band">
+          <div>
+            <h2>Нужен шиномонтаж или кондиционер?</h2>
+            <p>Позвоните — подскажем свободное время и стоимость работ. Работаем каждый день, в сезон лучше приезжать утром.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn--primary" href="tel:+79037965335">+7 903 796-53-35</a>
+            <a class="btn btn--ghost" href="https://yandex.ru/maps?mode=routes&rtext=~55.864106,37.478749&ruri=~ymapsbm1:%2F%2Forg%3Foid%3D1019497988" target="_blank" rel="noopener">Маршрут</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-in">
+      <div style="max-width:300px">
+        <a href="#top" class="logo" aria-label="СК-авто">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#40c9a0" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="2.4" fill="#e8fff7" stroke="none"/><path d="M12 3.6v3M12 17.4v3M3.6 12h3M17.4 12h3"/></svg>
+          </span>
+          <span>СК-авто<small>Сервисный комплекс</small></span>
+        </a>
+        <p style="margin-top:16px">Шиномонтаж, заправка автокондиционеров, сезонное хранение шин и ОСАГО на Смольной улице в Москве.</p>
+      </div>
+      <div class="ftr-cols">
+        <div>
+          <h5>Услуги</h5>
+          <ul>
+            <li><a href="#services">Шиномонтаж</a></li>
+            <li><a href="#services">Автокондиционеры</a></li>
+            <li><a href="#services">Хранение шин</a></li>
+            <li><a href="#services">ОСАГО</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Контакты</h5>
+          <ul>
+            <li><a href="tel:+79037965335">+7 903 796-53-35</a></li>
+            <li>Москва, Смольная ул., 34, стр. 8</li>
+            <li>Пн–Пт 10:00–19:00</li>
+            <li>Сб–Вс 11:00–18:00</li>
+          </ul>
+        </div>
+        <div>
+          <h5>Наш рейтинг</h5>
+          <ul>
+            <li><a href="https://yandex.ru/maps/org/1019497988" target="_blank" rel="noopener">4,8 на Яндекс Картах</a></li>
+            <li>136 отзывов клиентов</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="ftr-bot">
+      <span>© <span id="year">2026</span> СК-авто · ИП Гришин В.А. · ИНН 772065029407 · ОГРНИП 305770000302088</span>
+      <span>Цены на сайте не являются публичной офертой — уточняйте по телефону.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn--ghost" href="https://yandex.ru/maps?mode=routes&rtext=~55.864106,37.478749&ruri=~ymapsbm1:%2F%2Forg%3Foid%3D1019497988" target="_blank" rel="noopener">Маршрут</a>
+  <a class="btn btn--primary" href="tel:+79037965335">Позвонить</a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  // mobile menu
+  var burger = document.getElementById('burger');
+  var mnav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = mnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ mnav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); });
+  });
+
+  // schedule: Mon-Fri 10-19, Sat-Sun 11-18 (Moscow time)
+  function moscowNow(){
+    try{
+      var parts = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Moscow',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+      var o = {}; parts.forEach(function(p){ o[p.type]=p.value; });
+      var map = {Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+      return {day: map[o.weekday], h: parseInt(o.hour,10), m: parseInt(o.minute,10)};
+    }catch(e){
+      var d = new Date(); return {day: d.getDay(), h: d.getHours(), m: d.getMinutes()};
+    }
+  }
+  var now = moscowNow();
+  var weekend = (now.day === 0 || now.day === 6);
+  var openH = weekend ? 11 : 10, closeH = weekend ? 18 : 19;
+  var t = now.h + now.m/60;
+  var isOpen = t >= openH && t < closeH;
+  var dayNames = ['воскресенье','понедельник','вторник','среду','четверг','пятницу','субботу'];
+
+  var el1 = document.getElementById('openState');
+  if (el1){
+    el1.innerHTML = '<span class="dot' + (isOpen ? '' : ' off') + '"></span> <b>' + (isOpen ? 'Сейчас открыто' : 'Сейчас закрыто') + '</b> · ' + (weekend ? '11:00–18:00' : '10:00–19:00');
+  }
+  var el2 = document.getElementById('openState2');
+  if (el2){
+    el2.textContent = isOpen ? 'Сейчас открыто — заезжайте' : 'Откроемся в ' + (weekend ? '11:00' : '10:00');
+    var dot2 = el2.parentElement.querySelector('.dot');
+    if (dot2 && !isOpen) dot2.classList.add('off');
+  }
+  var hours = document.getElementById('hoursList');
+  if (hours){
+    var today = hours.querySelector('[data-d="' + now.day + '"]');
+    if (today) today.classList.add('today');
+  }
+  var y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+
+  // reveal on scroll
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.documentElement.classList.add('reveal-armed');
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    items.forEach(function(el, i){ el.style.transitionDelay = Math.min(i % 4, 3) * 60 + 'ms'; io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // lightbox for gallery
+  var figs = Array.prototype.slice.call(document.querySelectorAll('.gal-item img'));
+  if (figs.length){
+    var lb = document.createElement('div');
+    lb.style.cssText = 'position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;background:rgba(9,15,26,.92);padding:24px;cursor:zoom-out';
+    var big = document.createElement('img');
+    big.style.cssText = 'max-width:min(1100px,96vw);max-height:90vh;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.5)';
+    lb.appendChild(big);
+    document.body.appendChild(lb);
+    figs.forEach(function(img){
+      img.style.cursor = 'zoom-in';
+      img.addEventListener('click', function(){ big.src = img.src; lb.style.display = 'flex'; document.body.style.overflow='hidden'; });
+    });
+    lb.addEventListener('click', function(){ lb.style.display='none'; document.body.style.overflow=''; });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ lb.style.display='none'; document.body.style.overflow=''; } });
+  }
+})();
+</script>
+</body>
+</html>
